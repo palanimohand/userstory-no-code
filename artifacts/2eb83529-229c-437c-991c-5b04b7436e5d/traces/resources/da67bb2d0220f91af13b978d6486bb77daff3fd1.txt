@@ -1,0 +1,1 @@
+{"rid":"DVVE4B96A91N94AYBYSW","sid":"147-0016884-3815369","mid":"ATVPDKIKX0DER","sn":"www.amazon.com","reqs":[{"cel":{"k":"res_mcm","t":18941,"m":18}},{"csm":{"k":"chk","f":1,"l":{"cel":1,"csm":1},"s":"full"}}]}
