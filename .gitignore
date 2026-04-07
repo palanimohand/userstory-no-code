@@ -32,4 +32,4 @@ tmp/
 temp/
 
 # Sensitive configuration files
-config/salesforceLogin.json
+# config/salesforceLogin.json
