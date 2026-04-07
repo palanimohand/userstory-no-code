@@ -1,0 +1,25 @@
+{
+  "cookies": [
+    {
+      "name": "t",
+      "value": "PLACEHOLDER_TOKEN",
+      "domain": "domain.develop.lightning.force.com",
+      "path": "/cometd/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "BAYEUX_BROWSER",
+      "value": "PLACEHOLDER_BAYEUX_ID",
+      "domain": "domain.develop.lightning.force.com",
+      "path": "/cometd/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "note": "Replace placeholder values with actual credentials during local setup"
+}
